@@ -1,0 +1,15 @@
+# --- App (Streamlit + saved model) ---
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+
+# --- Notebook (EDA, comparison, SHAP) ---
+catboost
+shap
+matplotlib
+seaborn
+plotly
+nbformat
